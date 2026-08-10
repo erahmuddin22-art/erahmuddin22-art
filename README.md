@@ -46,7 +46,7 @@ Architecting the next generation of intelligent systems. I specialize in deep co
 
 ## 📫 Contact Me
 
-📧 Email: Ebrat.ml.ai@gmail.com 
+📧 Email: ebrat.ml.ai@gmail.com 
 
 💼 LinkedIn: [Rahmuddin Ebrat](https://www.linkedin.com/in/rahmuddin-ebrat-77b091404/)
 
