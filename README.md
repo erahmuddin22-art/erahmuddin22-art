@@ -42,3 +42,12 @@ Architecting the next generation of intelligent systems. I specialize in deep co
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=erahmuddin22-art&theme=tokyonight)](https://git.io/streak-stats)
 
 ![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=erahmuddin22-art&show_icons=true&theme=tokyonight)
+
+
+## 📫 Contact Me
+
+📧 Email: Ebrat.ml.ai@gmail.com 
+
+💼 LinkedIn: [Rahmuddin Ebrat](https://www.linkedin.com/in/rahmuddin-ebrat-77b091404/)
+
+🐙 GitHub: [erahmuddin22-art](https://github.com/erahmuddin22-art)
