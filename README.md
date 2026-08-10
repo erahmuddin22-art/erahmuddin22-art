@@ -48,7 +48,7 @@ Architecting the next generation of intelligent systems. I specialize in deep co
 
 | Platform | Details |
 |---|---|
-| 📧 **Email** | [your-email@gmail.com](mailto:ebrat.ml.ai@gmail.com) |
+| 📧 **Email** | [ebrat.ml.ai@gmail.com](mailto:ebrat.ml.ai@gmail.com) |
 | 💼 **LinkedIn** | [Rahmuddin Ebrat](https://www.linkedin.com/in/rahmuddin-ebrat-77b091404/) |
 | 🐙 **GitHub** | [erahmuddin22-art](https://github.com/erahmuddin22-art) |
 | 💬 **WhatsApp** | [Contact Me](https://wa.me/92 322 2427021) |
