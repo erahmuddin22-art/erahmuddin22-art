@@ -44,10 +44,11 @@ Architecting the next generation of intelligent systems. I specialize in deep co
 ![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=erahmuddin22-art&show_icons=true&theme=tokyonight)
 
 
-## 📫 Contact Me
+## 🔗 Contact & Connect
 
-📧 Email: ebrat.ml.ai@gmail.com 
-
-💼 LinkedIn: [Rahmuddin Ebrat](https://www.linkedin.com/in/rahmuddin-ebrat-77b091404/)
-
-🐙 GitHub: [erahmuddin22-art](https://github.com/erahmuddin22-art)
+| Platform | Details |
+|---|---|
+| 📧 **Email** | [your-email@gmail.com](mailto:ebrat.ml.ai@gmail.com) |
+| 💼 **LinkedIn** | [Rahmuddin Ebrat](https://www.linkedin.com/in/rahmuddin-ebrat-77b091404/) |
+| 🐙 **GitHub** | [erahmuddin22-art](https://github.com/erahmuddin22-art) |
+| 💬 **WhatsApp** | [Contact Me](https://wa.me/92 322 2427021) |
