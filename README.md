@@ -18,37 +18,49 @@
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 # 👨‍💻 About Me
 
-### Hello! I'm Rahmuddin Ebrat 👋
+<div align="center">
+
+<table>
+<tr>
+<td>
+
+### 👋 Hello, I'm Rahmuddin Ebrat
 
 I am a **Bachelor of Science in Artificial Intelligence student** at **Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology (PAF-IAST)** in Pakistan.
 
-I am passionate about **Artificial Intelligence, Machine Learning, Python, Software Development, and emerging technologies**.
+I am passionate about **Artificial Intelligence, Machine Learning, Python, Software Development, Data Science, and emerging technologies**.
 
-I enjoy learning new technologies, building projects, solving programming problems, and continuously improving my technical skills.
+I enjoy learning new technologies, solving programming problems, building projects, and continuously improving my technical knowledge.
 
-🎯 My long-term goal is to become a **professional AI Engineer** and develop intelligent solutions for real-world problems.
+My current focus is developing a strong foundation in **Programming, Data Science, Machine Learning, and Artificial Intelligence**.
+
+🎯 My long-term goal is to become a **professional AI Engineer** and build intelligent, practical, and impactful solutions for real-world problems.
 
 </td>
+</tr>
+</table>
 
-<td width="50%" valign="top">
+</div>
+
+---
 
 # 🎓 Education
 
-### 🏫 Pak-Austria Fachhochschule
+<div align="center">
 
-**Institute of Applied Sciences & Technology (PAF-IAST)**
+<table>
+<tr>
+<td align="center">
+
+## 🏫 Pak-Austria Fachhochschule
+
+### Institute of Applied Sciences & Technology
 
 <br>
 
-🎓 **Bachelor of Science**
-
-### 🤖 Artificial Intelligence
+🎓 **Bachelor of Science in Artificial Intelligence**
 
 📅 **2024 – Present**
 
@@ -56,21 +68,19 @@ I enjoy learning new technologies, building projects, solving programming proble
 
 <br>
 
-**Field of Study**
-
-`Artificial Intelligence`
-
-`Machine Learning`
-
-`Programming`
-
-`Data Science`
-
-`AI Technologies`
+| 🎯 Academic Focus | 🔬 Areas |
+|:---:|:---:|
+| 🤖 Artificial Intelligence | AI Fundamentals |
+| 🧠 Machine Learning | ML Concepts |
+| 🐍 Programming | Python / C++ / Java |
+| 📊 Data Science | Data Analysis |
+| 💻 Software Development | Application Development |
 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -144,6 +154,153 @@ Emerging Technologies
 
 ---
 
+# 🧩 Core Competencies
+
+<div align="center">
+
+<table>
+<tr>
+<th>💻 Technical</th>
+<th>🧠 Analytical</th>
+<th>🤝 Professional</th>
+</tr>
+
+<tr>
+<td>
+
+Programming
+
+Python
+
+C++
+
+Java
+
+Object-Oriented Programming
+
+Software Development
+
+Data Structures
+
+Algorithms
+
+</td>
+
+<td>
+
+Problem Solving
+
+Critical Thinking
+
+Logical Thinking
+
+Analytical Thinking
+
+Research
+
+Debugging
+
+Algorithmic Thinking
+
+Decision Making
+
+</td>
+
+<td>
+
+Communication
+
+Teamwork
+
+Collaboration
+
+Leadership
+
+Time Management
+
+Adaptability
+
+Continuous Learning
+
+Presentation Skills
+
+</td>
+</tr>
+
+<tr>
+<th>🤖 AI & Data</th>
+<th>🛠️ Development</th>
+<th>📚 Academic</th>
+</tr>
+
+<tr>
+<td>
+
+Artificial Intelligence
+
+Machine Learning
+
+Data Science
+
+Data Analysis
+
+Data Visualization
+
+Generative AI
+
+AI Applications
+
+Predictive Modeling
+
+</td>
+
+<td>
+
+Git
+
+GitHub
+
+VS Code
+
+Application Development
+
+Clean Code
+
+Code Organization
+
+Testing
+
+Debugging
+
+</td>
+
+<td>
+
+Academic Research
+
+Technical Writing
+
+Project Work
+
+Mathematics
+
+Computer Science
+
+Independent Learning
+
+Technical Documentation
+
+Knowledge Sharing
+
+</td>
+</tr>
+
+</table>
+
+</div>
+
+---
+
 # 💻 Technical Skills
 
 <div align="center">
@@ -189,23 +346,6 @@ Emerging Technologies
 
 </tr>
 </table>
-
-</div>
-
----
-
-# 🧩 Core Competencies
-
-<div align="center">
-
-| 💻 Technical Skills | 🧠 Analytical Skills | 🚀 Professional Skills |
-|:---:|:---:|:---:|
-| Programming | Problem Solving | Communication |
-| Python | Critical Thinking | Teamwork |
-| C++ | Logical Thinking | Collaboration |
-| Java | Algorithms | Continuous Learning |
-| OOP | Data Structures | Adaptability |
-| Software Development | Research | Leadership |
 
 </div>
 
@@ -274,14 +414,43 @@ Emerging Technologies
 
 <div align="center">
 
-| 🧠 Area | 📈 Focus |
-|:---|:---|
-| 🐍 Python | Programming & AI Development |
-| 📊 Data Science | Data Analysis & Visualization |
-| 🧠 Machine Learning | ML Fundamentals & Models |
-| 🤖 Artificial Intelligence | AI Concepts & Applications |
-| ✨ Generative AI | Modern AI Technologies |
-| 💻 Software Engineering | Building Better Applications |
+<table>
+<tr>
+<th>🧠 Area</th>
+<th>📈 Focus</th>
+</tr>
+
+<tr>
+<td>🐍 Python</td>
+<td>Programming & AI Development</td>
+</tr>
+
+<tr>
+<td>📊 Data Science</td>
+<td>Data Analysis & Visualization</td>
+</tr>
+
+<tr>
+<td>🧠 Machine Learning</td>
+<td>ML Fundamentals & Models</td>
+</tr>
+
+<tr>
+<td>🤖 Artificial Intelligence</td>
+<td>AI Concepts & Applications</td>
+</tr>
+
+<tr>
+<td>✨ Generative AI</td>
+<td>Modern AI Technologies</td>
+</tr>
+
+<tr>
+<td>💻 Software Engineering</td>
+<td>Building Better Applications</td>
+</tr>
+
+</table>
 
 </div>
 
@@ -323,11 +492,6 @@ Emerging Technologies
 </tr>
 
 </table>
-
-<br>
-
-🇦🇫 🇹🇯 **Pamiri / Shughnani**  
-*Spoken across communities in Afghanistan and Tajikistan*
 
 </div>
 
@@ -419,7 +583,7 @@ Creating technology that solves real-world problems.
 
 <div align="center">
 
-## 💫 Learn • Build • Innovate • Grow 🚀
+# 💫 Learn • Build • Innovate • Grow 🚀
 
 ### 🤖 Building Today. Learning Every Day. Creating Tomorrow.
 
