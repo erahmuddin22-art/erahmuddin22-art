@@ -546,7 +546,7 @@ Creating technology that solves real-world problems.
 
 ### 📧 Email
 
-[Ebrat.ml.ai@gmail.com](mailto:Ebrat.ml.ai@gmail.com)
+[Ebrat.ml.ai@gmail.com](mailto:ebrat.ml.ai@gmail.com)
 
 </td>
 
