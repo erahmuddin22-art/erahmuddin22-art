@@ -1,54 +1,232 @@
-# Hi there I'm Rahmuddin Ebrat 👋
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                    RAHMUDDIN EBRAT                            -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-![Status](https://img.shields.io/badge/Status-Artificial%20Intelligence%20Student-blue)
-![University](https://img.shields.io/badge/University-Pak--Austria%20Fachhochschule-red)
-![Specialization](https://img.shields.io/badge/Specialization-Complex%20ML%20Models%20%26%20AI%20Systems-green)
+<div align="center">
 
-Architecting the next generation of intelligent systems. I specialize in deep convolutional and recurrent neural networks, natural language processing, and advanced database integration, prioritizing system performance and ethical AI deployment over simplistic frameworks.
+# 👋 Hi, I'm **Rahmuddin Ebrat**
 
----
+### 🤖 BS Artificial Intelligence Student | 💻 Developer | 🧠 ML Enthusiast
 
-## ⚙️ Engineering Focus & Methodology
+<p>
+  <a href="https://github.com/erahmuddin22-art">
+    <img src="https://img.shields.io/badge/GitHub-erahmuddin22--art-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:Ebrat.ml.ai@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-- *AI Paradigm:* Mastering the full lifecycle from data preprocessing and complex feature engineering to deep model architecture design and deployment using PyTorch and TensorFlow.
-- *Database & Scale:* Transitioning from local prototypes to production-grade distributed AI systems, utilizing optimized backends and microservices.
-- *Rigorous Testing:* Employing advanced model cross-validation and rigorous evaluation metrics, with no room for IDE-automated shortcuts. Deactivating auto-completion to master core concepts.
+📍 Pakistan &nbsp; | &nbsp; 🎓 PAF-IAST &nbsp; | &nbsp; 🤖 Artificial Intelligence
 
----
-
-## 🛠️ Core Tech Stack, Logic & Systems
-
-[![My Skills](https://skillicons.dev/icons?i=py,cpp,cs,js,nodejs,html,css,git,github,vscode,pycharm,jupyter,tensorflow,pytorch,azure)](https://skillicons.dev)
-
-### Databases & Systems
-[![My Skills](https://skillicons.dev/icons?i=mysql,powershell,githubactions)](https://skillicons.dev)
-
-### Dev Env
-[![My Skills](https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,github,jupyter)](https://skillicons.dev)
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🧑‍💻 About Me
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![AI Portfolio](https://img.shields.io/badge/AI_PORTFOLIO-FF6F00?style=for-the-badge&logo=google&logoColor=white)](https://github.com/erahmuddin22-art)
-[![Kaggle Profile](https://img.shields.io/badge/KAGGLE_PROFILE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/YOUR_KAGGLE)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ebrat.ml.ai@gmail.com)
+I am a **Bachelor of Science in Artificial Intelligence student** at
+**Pak-Austria Fachhochschule: Institute of Applied Sciences & Technology (PAF-IAST)**.
+
+I am passionate about **Artificial Intelligence, Machine Learning, Python,
+Software Engineering, and emerging technologies**.
+
+My journey combines academic learning with practical experience in
+**software development, technical evaluation, education, leadership, and
+machine learning**.
+
+🎯 My goal is to grow into a professional **AI Engineer** and build practical,
+impactful, and intelligent solutions.
 
 ---
 
-## 📊 System Analytics
+## 🎓 Education
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=erahmuddin22-art&theme=tokyonight)](https://git.io/streak-stats)
+### 🏫 Pak-Austria Fachhochschule (PAF-IAST)
 
-![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=erahmuddin22-art&show_icons=true&theme=tokyonight)
+**Bachelor's in Artificial Intelligence**  
+📍 Haripur, Pakistan  
+📅 2024 – Present
+
+---
+
+## 💼 Professional Experience
+
+### 🧠 Machine Learning Intern — FlyRank
+**July 2026 – Present**
+
+- Working in a practical Machine Learning environment
+- Developing hands-on understanding of ML concepts and workflows
+- Expanding practical knowledge in Artificial Intelligence and Machine Learning
+
+---
+
+### 💻 Technical Interviewer & Evaluator — JBL IT Consulting Co.
+**2026 – Present | Remote**
+
+- Conduct technical interviews for Software Engineering candidates
+- Evaluate coding proficiency and algorithmic problem-solving
+- Review technical portfolios and GitHub repositories
+- Participate in technical discussions with international engineering teams
+- Provide feedback related to software engineering practices
+
+---
+
+### 🐍 Python & App Development Intern — CodeAlpha
+**March 2026 – April 2026 | Remote**
+
+- Developed applications using Python
+- Worked with foundational Machine Learning and AI features
+- Applied data structures and debugging techniques
+- Worked in a virtual Agile environment
+- Focused on clean code and efficient application logic
+
+---
+
+### 📚 Manager & Mathematics Instructor — Moj-e-Andisha Training Center
+**February 2021 – December 2021 | Afghanistan**
+
+- Supervised teachers and academic activities
+- Planned class schedules and student enrollment
+- Taught mathematics at secondary level
+- Prepared lesson plans, exams, and assessments
+- Guided students in problem-solving and academic development
+
+---
+
+### 🎨 Graphic Designer — Ariana Tabi Complex Hospital
+**May 2022 – March 2023 | Afghanistan**
+
+- Designed visual materials for promotions and events
+- Created digital graphics for social media
+- Edited images and videos
+- Collaborated with staff on creative requirements
+- Supported visual communication and awareness campaigns
+
+---
+
+# 🧠 Artificial Intelligence & Machine Learning
+
+### 🔬 Areas of Interest
+
+🤖 Artificial Intelligence  
+🧠 Machine Learning  
+📊 Data Science  
+✨ Generative AI  
+👁️ Computer Vision  
+💬 Natural Language Processing  
+⚙️ AI Applications  
+📈 Data-Driven Technologies
+
+---
+
+# 💻 Technical Skills
+
+### 🧑‍💻 Programming
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 🌐 Web & Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🛠️ Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+### 🧩 Core Skills
+
+`Object-Oriented Programming` • `Problem Solving` • `Data Structures`  
+`Software Engineering` • `App Development` • `Technical Evaluation`  
+`Leadership` • `Team Management` • `Communication`
+
+---
+
+# 🚀 My Learning Journey
+
+```text
+Programming
+     │
+     ▼
+Python / C++ / Java
+     │
+     ▼
+Object-Oriented Programming
+     │
+     ▼
+Software Development
+     │
+     ▼
+Data Science
+     │
+     ▼
+Machine Learning
+     │
+     ▼
+Artificial Intelligence
+     │
+     ▼
+AI Engineering 🚀
+
+📚 Currently Learning
+🐍 Advanced Python
+📊 Data Science
+🤖 Machine Learning
+🧠 Artificial Intelligence
+📈 Data Analysis
+✨ Generative AI
+⚙️ AI Engineering
+
+🌟 What I Bring
+�
+
+💻 Technical
+🧠 Analytical
+🤝 Professional
+Programming
+Problem Solving
+Communication
+AI & ML
+Critical Thinking
+Leadership
+Software Development
+Algorithms
+Team Management
+App Development
+Logical Thinking
+Technical Evaluation
+�
+
+🌍 Languages
+🇦🇫 🇹🇯 Pamiri / Shughnani — Native
+🇦🇫 Persian (Dari) — Native
+🇦🇫 Pashto — Fluent
+🇬🇧 English — Intermediate
+🇵🇰 Urdu — Intermediate
+
+🎯 Career Goal
+To become a professional AI Engineer who builds practical, intelligent, and impactful solutions using Artificial Intelligence and Machine Learning.
+I am continuously improving my programming, software engineering, data science, and AI skills while gaining practical experience through projects, internships, and professional opportunities.
+
+Connect With Me
+�
+
+📧 Email: Ebrat.ml.ai@gmail.com
+📱 WhatsApp / Phone: +92 322 2427021
+�
 
 
-## 🔗 Contact & Connect
+�
+￼ 
+�
+￼ 
 
-| Platform | Details |
-|---|---|
-|  **Email** | [ebrat.ml.ai@gmail.com](mailto:ebrat.ml.ai@gmail.com) |
-|  **LinkedIn** | [Rahmuddin Ebrat](https://www.linkedin.com/in/rahmuddin-ebrat-77b091404/) |
-|  **GitHub** | [erahmuddin22-art](https://github.com/erahmuddin22-art) |
-|  **WhatsApp** | [+923222427021]
+
