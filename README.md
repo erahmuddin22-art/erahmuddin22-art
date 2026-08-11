@@ -3,15 +3,16 @@
 # 🤖 RAHMUDDIN EBRAT
 
 ### 🎓 BS Artificial Intelligence Student
-### 🧠 Machine Learning Enthusiast | 💻 Software Developer | 🚀 Aspiring AI Engineer
+### 🧠 AI & Machine Learning Enthusiast | 💻 Developer | 🚀 Future AI Engineer
 
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-erahmuddin22--art-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erahmuddin22-art)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahmuddin%20Ebrat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahmuddin-ebrat-23596b40b/)
 [![Email](https://img.shields.io/badge/Email-Ebrat.ml.ai%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Ebrat.ml.ai@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92%20322%202427021-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923222427021)
 
-📍 **Pakistan** &nbsp; | &nbsp; 🎓 **PAF-IAST** &nbsp; | &nbsp; 🤖 **Artificial Intelligence**
+📍 **Pakistan** &nbsp; • &nbsp; 🎓 **PAF-IAST** &nbsp; • &nbsp; 🤖 **Artificial Intelligence**
 
 </div>
 
@@ -21,50 +22,51 @@
 <tr>
 <td width="50%" valign="top">
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-I am a **Bachelor of Science in Artificial Intelligence student** at **Pak-Austria Fachhochschule: Institute of Applied Sciences & Technology (PAF-IAST)**.
+### Hello! I'm Rahmuddin Ebrat 👋
 
-I am passionate about:
+I am a **Bachelor of Science in Artificial Intelligence student** at **Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology (PAF-IAST)** in Pakistan.
 
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 🐍 Python
-- 💻 Software Engineering
-- 📊 Data Science
-- 🚀 Emerging Technologies
+I am passionate about **Artificial Intelligence, Machine Learning, Python, Software Development, and emerging technologies**.
 
-My goal is to become a professional **AI Engineer** and build practical, intelligent, and impactful solutions.
+I enjoy learning new technologies, building projects, solving programming problems, and continuously improving my technical skills.
+
+🎯 My long-term goal is to become a **professional AI Engineer** and develop intelligent solutions for real-world problems.
 
 </td>
 
 <td width="50%" valign="top">
 
-## 🎓 Education
+# 🎓 Education
 
 ### 🏫 Pak-Austria Fachhochschule
 
 **Institute of Applied Sciences & Technology (PAF-IAST)**
 
-🎓 **Bachelor's in Artificial Intelligence**
+<br>
 
-📅 2024 – Present
+🎓 **Bachelor of Science**
 
-📍 Haripur, Pakistan
+### 🤖 Artificial Intelligence
 
----
+📅 **2024 – Present**
 
-### 📚 Previous Education
+📍 **Haripur, Pakistan**
 
-**UCA School of Professional & Continuing Education**
+<br>
 
-English Language  
-`2022 – 2023`
+**Field of Study**
 
-**Deshar Boys School**
+`Artificial Intelligence`
 
-High School  
-`2009 – 2021`
+`Machine Learning`
+
+`Programming`
+
+`Data Science`
+
+`AI Technologies`
 
 </td>
 </tr>
@@ -72,125 +74,86 @@ High School
 
 ---
 
-# 💼 Professional Experience
+# 🤖 AI & Machine Learning
+
+<div align="center">
 
 <table>
 <tr>
-<th>💼 Position</th>
-<th>🏢 Organization</th>
-<th>📅 Period</th>
-<th>🌍 Location</th>
-</tr>
 
-<tr>
-<td><b>🧠 Machine Learning Intern</b></td>
-<td><b>FlyRank</b></td>
-<td>July 2026 – Present</td>
-<td>Remote</td>
-</tr>
+<td align="center" width="25%">
+<br>
+🤖
+<br><br>
+<b>Artificial Intelligence</b>
+<br><br>
+AI Concepts
+<br>
+Intelligent Systems
+<br>
+AI Applications
+<br><br>
+</td>
 
-<tr>
-<td><b>💻 Technical Interviewer & Evaluator</b></td>
-<td><b>JBL IT Consulting Co.</b></td>
-<td>2026 – Present</td>
-<td>Remote</td>
-</tr>
+<td align="center" width="25%">
+<br>
+🧠
+<br><br>
+<b>Machine Learning</b>
+<br><br>
+ML Fundamentals
+<br>
+Predictive Models
+<br>
+Model Development
+<br><br>
+</td>
 
-<tr>
-<td><b>🐍 Python & App Development Intern</b></td>
-<td><b>CodeAlpha</b></td>
-<td>March 2026 – April 2026</td>
-<td>Remote</td>
-</tr>
+<td align="center" width="25%">
+<br>
+📊
+<br><br>
+<b>Data Science</b>
+<br><br>
+Data Analysis
+<br>
+Data Visualization
+<br>
+Data-Driven Solutions
+<br><br>
+</td>
 
-<tr>
-<td><b>📚 Manager & Mathematics Instructor</b></td>
-<td><b>Moj-e-Andisha Training Center</b></td>
-<td>Feb 2021 – Dec 2021</td>
-<td>Afghanistan</td>
-</tr>
+<td align="center" width="25%">
+<br>
+✨
+<br><br>
+<b>Generative AI</b>
+<br><br>
+AI Tools
+<br>
+LLM Concepts
+<br>
+Emerging Technologies
+<br><br>
+</td>
 
-<tr>
-<td><b>🎨 Graphic Designer</b></td>
-<td><b>Ariana Tabi Complex Hospital</b></td>
-<td>May 2022 – Mar 2023</td>
-<td>Afghanistan</td>
 </tr>
-
 </table>
 
----
-
-# 🧠 Experience Highlights
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 FlyRank — Machine Learning
-
-- Practical Machine Learning experience
-- AI & ML concepts
-- Machine Learning workflows
-- Hands-on technical learning
-- Developing practical ML knowledge
-
-</td>
-
-<td width="50%" valign="top">
-
-### 💻 JBL IT Consulting
-
-- Technical interviews
-- Candidate evaluation
-- Coding assessment
-- Algorithmic problem solving
-- GitHub & portfolio review
-- International technical collaboration
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🐍 CodeAlpha
-
-- Python development
-- Application development
-- AI integration
-- Foundational ML algorithms
-- Debugging
-- Data Structures
-- Agile collaboration
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📚 Moj-e-Andisha
-
-- Team management
-- Teacher supervision
-- Mathematics instruction
-- Academic planning
-- Student enrollment
-- Problem solving
-
-</td>
-</tr>
-
-</table>
+</div>
 
 ---
 
 # 💻 Technical Skills
 
+<div align="center">
+
 <table>
 <tr>
+
 <td align="center" width="33%">
 
-### 🐍 Programming
+## 🐍 Programming
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
@@ -202,90 +165,106 @@ High School
 
 <td align="center" width="33%">
 
-### 🌐 Development
+## 🧠 AI / ML
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![ML](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Data Science](https://img.shields.io/badge/Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </td>
 
 <td align="center" width="33%">
 
-### 🛠️ Tools
+## 🛠️ Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
-
 </td>
+
 </tr>
 </table>
 
----
-
-# 🤖 AI & Machine Learning
-
-<table>
-<tr>
-<td align="center">🤖<br><b>Artificial Intelligence</b></td>
-<td align="center">🧠<br><b>Machine Learning</b></td>
-<td align="center">📊<br><b>Data Science</b></td>
-<td align="center">✨<br><b>Generative AI</b></td>
-</tr>
-
-<tr>
-<td align="center">👁️<br><b>Computer Vision</b></td>
-<td align="center">💬<br><b>NLP</b></td>
-<td align="center">⚙️<br><b>AI Applications</b></td>
-<td align="center">📈<br><b>Data-Driven Tech</b></td>
-</tr>
-</table>
+</div>
 
 ---
 
 # 🧩 Core Competencies
 
-<table>
-<tr>
-<td align="center">💡 Problem Solving</td>
-<td align="center">🧠 Critical Thinking</td>
-<td align="center">⚙️ Software Engineering</td>
-</tr>
+<div align="center">
 
-<tr>
-<td align="center">📚 Data Structures</td>
-<td align="center">🔧 Object-Oriented Programming</td>
-<td align="center">👨‍💻 Programming</td>
-</tr>
+| 💻 Technical Skills | 🧠 Analytical Skills | 🚀 Professional Skills |
+|:---:|:---:|:---:|
+| Programming | Problem Solving | Communication |
+| Python | Critical Thinking | Teamwork |
+| C++ | Logical Thinking | Collaboration |
+| Java | Algorithms | Continuous Learning |
+| OOP | Data Structures | Adaptability |
+| Software Development | Research | Leadership |
 
-<tr>
-<td align="center">🤝 Communication</td>
-<td align="center">👑 Leadership</td>
-<td align="center">👥 Team Management</td>
-</tr>
-</table>
+</div>
 
 ---
 
-# 🚀 Learning Journey
+# 🚀 My AI Learning Journey
 
 <div align="center">
 
-| 🔢 Stage | 🧠 Focus |
-|:---:|:---|
-| 01 | 💻 Programming Fundamentals |
-| 02 | 🐍 Python / C++ / Java |
-| 03 | 🔧 Object-Oriented Programming |
-| 04 | 💻 Software Development |
-| 05 | 📊 Data Science |
-| 06 | 🧠 Machine Learning |
-| 07 | 🤖 Artificial Intelligence |
-| 08 | 🚀 AI Engineering |
+<table>
+<tr>
+<th>🔢 Stage</th>
+<th>🎯 Focus Area</th>
+<th>📌 Goal</th>
+</tr>
+
+<tr>
+<td>01</td>
+<td>💻 Programming</td>
+<td>Build strong programming foundations</td>
+</tr>
+
+<tr>
+<td>02</td>
+<td>🐍 Python</td>
+<td>Develop practical Python skills</td>
+</tr>
+
+<tr>
+<td>03</td>
+<td>🔧 OOP & Software Development</td>
+<td>Build structured applications</td>
+</tr>
+
+<tr>
+<td>04</td>
+<td>📊 Data Science</td>
+<td>Work with data and insights</td>
+</tr>
+
+<tr>
+<td>05</td>
+<td>🧠 Machine Learning</td>
+<td>Build and understand ML models</td>
+</tr>
+
+<tr>
+<td>06</td>
+<td>🤖 Artificial Intelligence</td>
+<td>Develop intelligent solutions</td>
+</tr>
+
+<tr>
+<td>07</td>
+<td>🚀 AI Engineering</td>
+<td>Become a professional AI Engineer</td>
+</tr>
+
+</table>
 
 </div>
 
@@ -293,19 +272,18 @@ High School
 
 # 📚 Currently Learning
 
-<table>
-<tr>
-<td align="center">🐍<br><b>Advanced Python</b></td>
-<td align="center">📊<br><b>Data Science</b></td>
-<td align="center">🧠<br><b>Machine Learning</b></td>
-</tr>
+<div align="center">
 
-<tr>
-<td align="center">🤖<br><b>Artificial Intelligence</b></td>
-<td align="center">✨<br><b>Generative AI</b></td>
-<td align="center">📈<br><b>Data Analysis</b></td>
-</tr>
-</table>
+| 🧠 Area | 📈 Focus |
+|:---|:---|
+| 🐍 Python | Programming & AI Development |
+| 📊 Data Science | Data Analysis & Visualization |
+| 🧠 Machine Learning | ML Fundamentals & Models |
+| 🤖 Artificial Intelligence | AI Concepts & Applications |
+| ✨ Generative AI | Modern AI Technologies |
+| 💻 Software Engineering | Building Better Applications |
+
+</div>
 
 ---
 
@@ -313,13 +291,43 @@ High School
 
 <div align="center">
 
-| 🌐 Language | 📊 Level |
-|:---|:---:|
-| 🇦🇫 🇹🇯 **Pamiri / Shughnani** | ⭐ Native |
-| 🇦🇫 **Persian (Dari)** | ⭐ Native |
-| 🇦🇫 **Pashto** | ⭐ Fluent |
-| 🇬🇧 **English** | ⭐ Intermediate |
-| 🇵🇰 **Urdu** | ⭐ Intermediate |
+<table>
+<tr>
+<th>🌐 Language</th>
+<th>📊 Level</th>
+</tr>
+
+<tr>
+<td>🇦🇫 🇹🇯 <b>Pamiri / Shughnani</b></td>
+<td>⭐ Native</td>
+</tr>
+
+<tr>
+<td>🇦🇫 <b>Persian</b></td>
+<td>⭐ Native</td>
+</tr>
+
+<tr>
+<td>🇦🇫 <b>Pashto</b></td>
+<td>⭐ Fluent</td>
+</tr>
+
+<tr>
+<td>🇬🇧 <b>English</b></td>
+<td>⭐ Intermediate</td>
+</tr>
+
+<tr>
+<td>🇵🇰 <b>Urdu</b></td>
+<td>⭐ Intermediate</td>
+</tr>
+
+</table>
+
+<br>
+
+🇦🇫 🇹🇯 **Pamiri / Shughnani**  
+*Spoken across communities in Afghanistan and Tajikistan*
 
 </div>
 
@@ -327,47 +335,37 @@ High School
 
 # 🎯 Career Vision
 
-<table>
-<tr>
-<td align="center">
-
-## 🤖 AI Engineer
-
-Build intelligent and practical AI solutions.
-
-</td>
-
-<td align="center">
-
-## 🧠 Machine Learning
-
-Develop strong ML knowledge through practical experience.
-
-</td>
-
-<td align="center">
-
-## 🚀 Innovation
-
-Use technology to solve real-world problems.
-
-</td>
-</tr>
-</table>
-
----
-
-# 📊 GitHub Analytics
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=erahmuddin22-art&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
+<table>
+<tr>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erahmuddin22-art&layout=compact&theme=tokyonight&hide_border=true" width="41%"/>
+<td width="33%" align="center">
 
-<br><br>
+### 🤖 AI Engineer
 
-<img src="https://streak-stats.demolab.com?user=erahmuddin22-art&theme=tokyonight&hide_border=true" width="70%"/>
+Building intelligent and practical AI solutions.
+
+</td>
+
+<td width="33%" align="center">
+
+### 🧠 ML Developer
+
+Learning and developing Machine Learning models.
+
+</td>
+
+<td width="33%" align="center">
+
+### 🚀 Technology Builder
+
+Creating technology that solves real-world problems.
+
+</td>
+
+</tr>
+</table>
 
 </div>
 
@@ -375,17 +373,45 @@ Use technology to solve real-world problems.
 
 # 📫 Contact & Connect
 
-<table align="center">
-<tr>
-<td align="center">📧<br><b>Email</b><br><a href="mailto:Ebrat.ml.ai@gmail.com">Ebrat.ml.ai@gmail.com</a></td>
-<td align="center">📱<br><b>WhatsApp</b><br><a href="https://wa.me/923222427021">+92 322 2427021</a></td>
-<td align="center">🐙<br><b>GitHub</b><br><a href="https://github.com/erahmuddin22-art">erahmuddin22-art</a></td>
-</tr>
-</table>
-
 <div align="center">
 
-### 🔗 Let's Connect & Build Something Amazing Together! 🚀
+<table>
+<tr>
+
+<td align="center" width="25%">
+
+### 📧 Email
+
+[Ebrat.ml.ai@gmail.com](mailto:Ebrat.ml.ai@gmail.com)
+
+</td>
+
+<td align="center" width="25%">
+
+### 📱 WhatsApp
+
+[+92 322 2427021](https://wa.me/923222427021)
+
+</td>
+
+<td align="center" width="25%">
+
+### 💼 LinkedIn
+
+[Connect With Me](https://www.linkedin.com/in/rahmuddin-ebrat-23596b40b/)
+
+</td>
+
+<td align="center" width="25%">
+
+### 🐙 GitHub
+
+[My GitHub](https://github.com/erahmuddin22-art)
+
+</td>
+
+</tr>
+</table>
 
 </div>
 
@@ -393,10 +419,16 @@ Use technology to solve real-world problems.
 
 <div align="center">
 
-# 💫 Building Today • Learning Every Day • Creating Tomorrow 🚀
+## 💫 Learn • Build • Innovate • Grow 🚀
 
-### ⭐ Thanks for visiting my profile!
+### 🤖 Building Today. Learning Every Day. Creating Tomorrow.
 
-<img src="https://komarev.com/ghpvc/?username=erahmuddin22-art&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
+<br>
+
+⭐ **Thanks for visiting my GitHub profile!**
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=erahmuddin22-art&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
 
 </div>
