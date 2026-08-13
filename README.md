@@ -64,7 +64,7 @@ My current focus is developing a strong foundation in **Programming, Data Scienc
 
 📅 **2024 – Present**
 
-📍 **Haripur, Pakistan**
+📍 **Islamabad, Pakistan**
 
 <br>
 
